@@ -3,3 +3,5 @@
 
 #Introduction
 
+[Part 1: GrovePi Zero Hardware >>](Part-1.-GrovePi-Zero-Hardware)
+
