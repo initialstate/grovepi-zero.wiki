@@ -1,13 +1,13 @@
 [![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/WundergroundDashboard.png)](https://youtu.be/kHzaC1SE7Ro)
 
 Now for the fun part. We are ready to start using the Wunderground API to create a weather dashboard and capture the weather history for wherever we choose.  To do this, we are going to use the Python script:
-https://github.com/InitialState/wunderground-sensehat/blob/master/wunderground.py. This script simply calls the Wunderground API using your API key and retrieves the weather information on a specified time interval. It also streams that data to your Initial State account, which will allow you to create a Wunderground dashboard.
+https://github.com/initialstate/grovepi-zero/blob/master/wunderground.py. This script simply calls the Wunderground API using your API key and retrieves the weather information on a specified time interval. It also streams that data to your Initial State account, which will allow you to create a Wunderground dashboard.
 
 ![Wunderground Dashboard](https://github.com/InitialState/wunderground-sensehat/wiki/img/wunderground_dashboard.png)
 
 You can either copy this script to your Pi, or access it through the Github repository that we cloned earlier. You can do this by changing into your wunderground-sensehat directory by typing:
 
-    $ cd wunderground-sensehat
+    $ cd grovepi-zero
 
 From here, you'll be able to access the python file that we'll run to create our weather dashboard.
 
