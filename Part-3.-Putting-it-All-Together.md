@@ -1,5 +1,4 @@
 ![Initial State Dashboard](https://github.com/InitialState/grovepi-zero/wiki/img/initialstate-dashboard.jpg)
-### _https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6_
 
 Let's start by streaming the GrovePi Zero's temperature and humidity data to Initial State. We will use the script at https://github.com/initialstate/grovepi-zero/blob/master/grovepi-zero-dht22-initialstate.py. Before we run this script, we need to modify the user settings.
 
@@ -71,6 +70,8 @@ $ nohup sudo python grovepi-zero-wu.py &
 ```
 
 You can even setup your PiZero to run this script automatically using "sudo crontab -e" ([more info](http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/#more-2067)).
+
+You can view my dashboard that I created at _https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6_.
 
 That's it. We built a real project from beginning to end using the GrovePi Zero. Let's review the good and the bad.
 
