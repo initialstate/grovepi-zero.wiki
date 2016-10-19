@@ -4,7 +4,7 @@ Here is a list of every part that we need to get our Pi Zero up and running for 
 - [Rasbperry Pi Zero ($5)](https://www.adafruit.com/products/2885)
 - [MicroSD card ($4)](https://www.amazon.com/Kingston-microSDHC-Class-Memory-SDC4/dp/B00200K1TS/)
 - [Power supply ($8)](https://www.amazon.com/CanaKit-Raspberry-Supply-Adapter-Charger/dp/B00GF9T3I0/)
-- [2x20-pin Dual Male Header ($1)](https://www.adafruit.com/products/2822)
+- [2x20-pin Dual Male Header ($1)](https://www.adafruit.com/products/2822) (you get to solder this onto your Pi Zero)
 - [Wifi USB adapter ($9)](https://www.amazon.com/HomeSpot-Adapter-Converter-Plated-Raspberry/dp/B01K7ERQ8W/)
 - [USB to microUSB adapter ($2.50)](https://thepihut.com/products/usb-to-microusb-otg-converter-shim)
 - [Mini HDMI adapter ($6)](https://www.amazon.com/HomeSpot-Adapter-Converter-Plated-Raspberry/dp/B01K7ERQ8W/)
