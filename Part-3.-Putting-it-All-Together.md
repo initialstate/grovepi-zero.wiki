@@ -1,5 +1,5 @@
 ![Initial State Dashboard](https://github.com/InitialState/grovepi-zero/wiki/img/initialstate-dashboard.jpg)
-
+_https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6_
 Let's start by streaming the GrovePi Zero's temperature and humidity data to Initial State. We will use the script at https://github.com/initialstate/grovepi-zero/blob/master/grovepi-zero-dht22-initialstate.py. Before we run this script, we need to modify the user settings.
 
 ```Python
