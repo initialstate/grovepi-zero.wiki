@@ -32,6 +32,6 @@ $ sudo python grovepi-zero-air.py
 
 You should see the air quality sensor values printing to the screen.
 
-Once we know the hardware is working, we can move on to setting up our cloud services (Initial State and Wunderground) to finish out our real-time environmental monitoring/dasbhoard project.
+Once we know the hardware is working, we can move on to setting up our cloud services (Initial State and Wunderground) to finish out our real-time environmental monitoring/dashboard project.
 
 [<< Part 2: GrovePi Python Setup](Part-2.-GrovePi-Python-Setup) - [Part 3: Initial State >>](Part-3.-Initial-State)
