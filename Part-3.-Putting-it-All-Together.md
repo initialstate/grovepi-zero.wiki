@@ -28,7 +28,7 @@ $ cd ~/grovepi-zero
 $ sudo python grovepi-zero-dht22-initialstate.py
 ```
 
-Go to your Initial State account and look for a new bucket called Indoor Environment. Temperature and humidity data should be streaming in every minute.
+Go to your Initial State account and look for a new bucket called Indoor Environment. Temperature and humidity data should be streaming in every minute (you can make it stream faster by changing MINUTES_BETWEEN_READS to .02 in the user settings section of the script ... just don't let it stream too long or you will send in way more data than you want).
 
 Let's repeat this same process with the air quality sensor using this script (https://github.com/initialstate/grovepi-zero/blob/master/grovepi-zero-air-initialstate.py). Make sure you add your ACCESS_KEY to the user settings and run the script at the terminal. This script will append to the same data bucket as the temperature/humidity script. 
 
