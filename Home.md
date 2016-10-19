@@ -1,5 +1,6 @@
 #GrovePi Zero: A Simple, Compact Sensor Playground for your Pi Zero
 ---
+_by Jamie Bailey, October 19, 2016_
 
 #Introduction
 
