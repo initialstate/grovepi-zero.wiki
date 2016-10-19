@@ -69,6 +69,8 @@ If you want to setup your Pi Zero to run this script uninterrupted in the backgr
 $ nohup sudo python grovepi-zero-wu.py &
 ```
 
-You can even setup your PiZero to run this script automatically using "sudo crontab -e" ([more info](http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/#more-2067))
+You can even setup your PiZero to run this script automatically using "sudo crontab -e" ([more info](http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/#more-2067)).
+
+That's it. We built a real project from beginning to end using the GrovePi Zero. Let's review the good and the bad.
 
 [<< Part 3: A Wunderground Dashboard](Part-3.-A-Wunderground-Dashboard) - [Part 4: Final Verdict >>](Part-4.-Final-Verdict)
