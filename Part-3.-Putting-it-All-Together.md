@@ -61,7 +61,8 @@ METRIC_UNITS = False
 
 Make sure you add your Initial State ACCESS_KEY and your WUNDERGROUND_API_KEY and save. Run the script, and make sure a new data bucket gets created in your Initial State account (CITY Weather).
 
-The first time you load your data in Tiles, you will see a bunch of data tiles on the screen. You can easily customize your dashboard to look like the image above. A great step-by-step example of customizing a dashboard can be found [here](https://github.com/initialstate/pi-health-dashboard/wiki/Part-3.-Customize-Your-Dashboard).
+The first time you load your data in Tiles, you will see a bunch of data tiles on the screen. You can easily customize your dashboard to look like the image above. A great step-by-step example of customizing a dashboard can be found [here](https://github.com/initialstate/pi-health-dashboard/wiki/Part-3.-Customize-Your-Dashboard). You can view my dashboard that I created at https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6.
+
 
 If you want to setup your Pi Zero to run this script uninterrupted in the background, you can use the nohup command:
 
@@ -70,9 +71,6 @@ $ nohup sudo python grovepi-zero-wu.py &
 ```
 
 You can even setup your PiZero to run this script automatically using "sudo crontab -e" ([more info](http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/#more-2067)).
-
-You can view my dashboard that I created at 
-https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6
 
 That's it. We built a real project from beginning to end using the GrovePi Zero. Let's review the good and the bad.
 
