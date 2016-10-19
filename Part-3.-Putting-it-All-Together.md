@@ -59,6 +59,8 @@ METRIC_UNITS = False
 # ---------------------------------
 ```
 
-Make sure you add your Initial State ACCESS_KEY and your WUNDERGROUND_API_KEY and save. 
+Make sure you add your Initial State ACCESS_KEY and your WUNDERGROUND_API_KEY and save. Run the script, and make sure a new data bucket gets created in your Initial State account (CITY Weather).
+
+The first time you load your data in Tiles, you will see a bunch of data tiles on the screen. You can easily customize your dashboard to look like the image above. A great step-by-step example of customizing a dashboard can be found [here](https://github.com/initialstate/pi-health-dashboard/wiki/Part-3.-Customize-Your-Dashboard).
 
 [<< Part 3: A Wunderground Dashboard](Part-3.-A-Wunderground-Dashboard) - [Part 4: Final Verdict >>](Part-4.-Final-Verdict)
