@@ -1,6 +1,4 @@
-To get started, first connect the GrovePi Zero to your unpowered Raspberry Pi Zero by sliding the Pi pin headers into the GrovePi Zero pin socket. 
-
-Next, we need to install the GrovePi software onto our Pi to make reading Grove sensors super easy. We will follow the instructions listed at http://www.dexterindustries.com/GrovePi/get-started-with-the-grovepi/setting-software/ and add one step at the end. 
+We need to install the GrovePi software onto our Pi to make reading Grove sensors super easy. We will follow the instructions listed at http://www.dexterindustries.com/GrovePi/get-started-with-the-grovepi/setting-software/ and add one step at the end. 
 
 The TL;DR version is as follows:
 ```
