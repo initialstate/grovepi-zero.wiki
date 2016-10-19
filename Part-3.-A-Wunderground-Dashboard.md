@@ -49,6 +49,6 @@ This script is going to do a bit more than just read the weather data and send i
 
 Go to your Initial State account and look at your data. The screenshot of the dashboard above was taken after 9 days of data collection running at 15 minute intervals. You can edit your dashboard by changing chart types with the cog icon in the top right corner of each tile and by right-clicking on a tile to resize/move it around.
 
-The next step in this project is to start collecting weather data from our own sensors.
+We are now ready to put it all together.
 
 [<< Part 3: How to Use the Wunderground API](Part-3.-How-to-Use-the-Wunderground-API) - [Part 3: Putting it All Together >>](Part-3.-Putting-it-All-Together)
