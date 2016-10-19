@@ -15,8 +15,10 @@ $ hostname -I
 
 ![LX Terminal](https://github.com/InitialState/piot-101/wiki/img/IMG_3897.JPG)
 
-Write down your IP address. We will use this to remotely access our Pi Zero through SSH ([guide to using SSH](https://github.com/initialstate/piot-101/wiki/Part-2.-SSH/_edit)].
+Write down your IP address. We will use this to remotely access our Pi Zero through SSH ([guide to using SSH](https://github.com/initialstate/piot-101/wiki/Part-2.-SSH/_edit).
 
 Shutdown your Pi Zero and remove the HDMI connection and USB hub. Connect your wifi adapter to the micro USB adapter and reboot. Your Pi Zero should now look like the image at the top of this page.
+
+Next, let's install the GrovePi Python libraries.
 
 [<< Part 1: Plug-N-Stream Sensors](Part-1.-Plug-N-Stream-Sensors) - [Part 2: GrovePi Python Setup >>](Part-2.-GrovePi-Python-Setup)
