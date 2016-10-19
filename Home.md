@@ -16,7 +16,7 @@ In this thorough review, we will:
 - combine data from our sensors with Wunderground weather data to create a real-time, web-based environmental dashboard
 - not be bashful about anything we find awesome or awful in this entire experience
 
-Let's get started.
+This will be fun. Let's get started.
 
 [Part 1: GrovePi Zero Hardware >>](Part-1.-GrovePi-Zero-Hardware)
 
