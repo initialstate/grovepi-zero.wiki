@@ -1,4 +1,5 @@
-![Grove Pi Zero](https://github.com/InitialState/grovepi-zero/wiki/img/grove-pi-zero.jpg)
+![GrovePi Zero](https://github.com/InitialState/grovepi-zero/wiki/img/grove-pi-zero.jpg)
 
+The first thing you will notice about the GrovePi Zero the second you unbox it is how small it is. Optimized to attach to a Raspberry Pi Zero, the GrovePi Zero is slightly longer in length than the Pi Zero and roughly the same width. Being compact is a huge advantage when deploying a real project in your home or business. The GrovePi Zero wins big points on this front. There are six Grove connectors onboard, three analog/digital ports, one digital-only port, one i2c port, and one RPI serial port. The modular Grove system ([more info](http://wiki.seeedstudio.com/wiki/GROVE_System)) provides a standardized connector for every device, eliminating the need for a breadboard, add-on pull-up/down resistors, and tedious wiring. You simply plug-and-program. 
 
 [<< Introduction](Home) - [Part 1: Hardware Requirements >>](Part-1.-Hardware-Requirements)
