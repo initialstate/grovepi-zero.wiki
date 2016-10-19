@@ -71,7 +71,8 @@ $ nohup sudo python grovepi-zero-wu.py &
 
 You can even setup your PiZero to run this script automatically using "sudo crontab -e" ([more info](http://www.raspberrypi-spy.co.uk/2013/07/running-a-python-script-at-boot-using-cron/#more-2067)).
 
-You can view my dashboard that I created at _https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6_.
+You can view my dashboard that I created at 
+https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6
 
 That's it. We built a real project from beginning to end using the GrovePi Zero. Let's review the good and the bad.
 
