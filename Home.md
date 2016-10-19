@@ -11,7 +11,7 @@ The [GrovePi Zero](http://www.dexterindustries.com/shop/grovepizero/) by [Dexter
 
 In this thorough review, we will:
 - install a GrovePi Zero and its software libraries on a Raspberry Pi Zero
-- connect two sensors from the Grove universe, a DHT22 temperature/humidity sensor and an air quality sensors
+- connect two sensors from the Grove universe, a DHT22 temperature/humidity sensor and an air quality sensor
 - send data from those sensors to an IoT data platform, Initial State
 - combine data from our sensors with Wunderground weather data to create a real-time, web-based environmental dashboard
 
