@@ -4,7 +4,7 @@ The Weather Underground (http://www.wunderground.com) provides real-time online 
 
 Temperature, dew point, wind gust, humidity, precipitation, pressure, UV index, ... all easily available for wherever we want, whenever we want. Let's learn how to use Wunderground's super-simple API.
 
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using the wunderground api.png)](https://youtu.be/a9OLcLu_uW8)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using%20the%20wunderground%20api.png)](https://youtu.be/a9OLcLu_uW8)
 
 In order to use the Wunderground API, you first need your own API key. Getting an API key is quick and free. 
 
