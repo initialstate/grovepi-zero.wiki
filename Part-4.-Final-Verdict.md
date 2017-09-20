@@ -15,7 +15,7 @@ The GrovePi Zero misses the mark on price. $28 is simply too expensive compared 
 
 **Affordability: 5/10**
 
-##Bottom Line
+## Bottom Line
 The GrovePi Zero is a fantastic add-on board with unlimited potential. My only major problem with it is its price. If the GrovePi Zero were $15-$17, it would be the must-have accessory for anyone building IoT projects with the Pi Zero.
 
 [<< Part 3: Putting it All Together](Part-3.-Putting-it-All-Together)
