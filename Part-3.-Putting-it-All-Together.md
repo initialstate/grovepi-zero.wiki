@@ -21,7 +21,7 @@ METRIC_UNITS = False
 # ---------------------------------
 ```
 
-We need to place our Initial State ACCESS_KEY (which can be found at https://app.initialstate.com/#/account) on the corresponding line in our script. Run the script:
+We need to place our [Initial State ACCESS_KEY](https://support.initialstate.com/hc/en-us/articles/360002911931-Finding-an-Access-Key?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Grove%20Pi%20Zero%20-%20%5BFUS%5D%20-%20Access%20Key%20Support) on the corresponding line in our script. Run the script:
 
 ```
 $ cd ~/grovepi-zero
@@ -61,8 +61,7 @@ METRIC_UNITS = False
 
 Make sure you add your Initial State ACCESS_KEY and your WUNDERGROUND_API_KEY and save. Run the script, and make sure a new data bucket gets created in your Initial State account (CITY Weather).
 
-The first time you load your data in Tiles, you will see a bunch of data tiles on the screen. You can easily customize your dashboard to look like the image above. A great step-by-step example of customizing a dashboard can be found [here](https://github.com/initialstate/pi-health-dashboard/wiki/Part-3.-Customize-Your-Dashboard). You can view my dashboard that I created at https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6.
-
+The first time you load your data in Tiles, you will see a bunch of data tiles on the screen. You can easily customize your dashboard to look like the image above. A great step-by-step example of customizing a dashboard can be found [here](https://github.com/initialstate/pi-health-dashboard/wiki/Part-3.-Customize-Your-Dashboard). You can view my dashboard that I created [here](https://app.initialstate.com/#/tiles/f04919ee-1355-45a3-a595-a68c0186c4c6?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Grove%20Pi%20Zero%20-%20%5BPV%5D%20-%20Example%20Dashboard).
 
 If you want to setup your Pi Zero to run this script uninterrupted in the background, you can use the nohup command:
 
