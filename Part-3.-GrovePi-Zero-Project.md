@@ -1,6 +1,6 @@
 ![Grove Pi Project](https://github.com/InitialState/grovepi-zero/wiki/img/grovepi-zero-sensors-connected2.jpg)
 
-Our hardware is assembled and our GrovePi libraries have been installed. Let's make sure we can read our sensors and then connect that data to a web-based dashboard ([Initial State](https://www.initialstate.com)).
+Our hardware is assembled and our GrovePi libraries have been installed. Let's make sure we can read our sensors and then connect that data to a web-based dashboard ([Initial State](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Grove%20Pi%20Zero%20-%20%5BSU%5D%20-%20Initial%20State%20webpage)).
 
 You can clone all of the Python scripts that we will use in this project by going to your terminal and running:
 
